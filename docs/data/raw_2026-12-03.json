@@ -1,0 +1,402 @@
+[
+  {
+    "id": "426fec442f04",
+    "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+    "url": "https://gigazine.net/news/20261202-openpost/",
+    "summary_original": "X(旧Twitter)・YouTube・Instagram・Blueskyなど複数のSNSを並行して運用していると、投稿予約・サムネイル作成・動画編集・コメントやDMの確認が別々のサービスへ分散して手間がかかります。こうした投稿作成・予約投稿・自動再投稿・受信箱管理・画像編集・動画編集・GitHubリリースやRSSからの自動投稿ワークフローまでを1つの画面にまとめ、Dockerコンテナ1つでPostgreSQLごと手軽にセルフホストできる無料のオープンソースツール「OpenPost」を実際に構築して使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-02T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "efa482efbb56",
+    "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
+    "url": "https://gigazine.net/news/20261202-open-webui-multi-user/",
+    "summary_original": "1回目の記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールしてローカルAIを使える環境を構築し、2回目の記事では外部のPCからもローカルAIを利用できるようにしました。今回はOpen WebUIにユーザーアカウントを追加し、1台のPCで動作しているAIモデルを複数人で同時に利用できるようにしてみます。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-02T22:25:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "521251a99711",
+    "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
+    "url": "https://gigazine.net/news/20261202-code-driven-ai-illustrations/",
+    "summary_original": "ソフトウェアエンジニアでありブロガーとしても活動するサイモン・ウィリソン氏が、「大規模言語モデル(LLM)が出力するコード駆動型AIイラスト(ベクター画像)は、専用の画像生成モデルが出力するラスター画像(ビットマップ画像)より有用だ」とブログで主張しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-02T22:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c793d563eda2",
+    "title": "アカウント登録不要＆無料で使える二要素認証アプリ「Ente Auth」iOS版を使ってみた、Face IDによるロックや自動暗号化バックアップにも対応",
+    "url": "https://gigazine.net/news/20261202-ente-auth-ios/",
+    "summary_original": "二要素認証に必要なワンタイムパスワードを生成するアプリにはさまざまなものがありますが、無料かつアカウント登録不要で利用できるiOS対応アプリは限られています。オープンソースの二要素認証アプリ「Ente Auth」はアカウントを作成せずに利用できるほか、Face IDやパスワードによるアプリのロック、認証データの暗号化バックアップ、他の認証アプリからのデータ移行にも対応しているとのことなので、実際にiPhoneで使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-02T21:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "feb7fd642778",
+    "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+    "summary_original": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
+    "thumbnail": "",
+    "published": "2026-12-02T17:30:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "882ba40da384",
+    "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+    "summary_original": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。",
+    "thumbnail": "",
+    "published": "2026-12-02T17:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "fb2fa5dec3dc",
+    "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+    "summary_original": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
+    "thumbnail": "",
+    "published": "2026-12-02T16:56:09+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "4e9c7b8fbd45",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-02T15:59:23+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "c0469ee7c5df",
+    "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+    "summary_original": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
+    "thumbnail": "",
+    "published": "2026-12-02T15:21:43+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "de3271ef6691",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-02T15:06:47+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "d16868428a4d",
+    "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+    "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+    "summary_original": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\"\nThe article US security hacker George Hotz says AI is now smarter than he is and won&#039;t lose that lead anytime soon appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
+    "published": "2026-12-02T15:01:49+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "318c5775d9a4",
+    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+    "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "summary_original": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only.\nThe article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
+    "published": "2026-12-02T14:43:22+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "935076eec52d",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "summary_original": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+    "thumbnail": "",
+    "published": "2026-12-02T14:35:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "ec684a4ffc00",
+    "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+    "summary_original": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。",
+    "thumbnail": "",
+    "published": "2026-12-02T14:32:51+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "9b6efedfa954",
+    "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+    "url": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+    "summary_original": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy It Most AWS bills are not driven by compute. [&#8230;]\nThe post AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-02T14:24:20+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "a649d103012d",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "summary_original": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "thumbnail": "",
+    "published": "2026-12-02T14:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "d44352f0aee5",
+    "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+    "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+    "summary_original": "Alibaba&#8217;s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent systems. You can check the [&#8230;]\nThe post Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-02T13:42:13+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "43e7d8669d20",
+    "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
+    "url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+    "summary_original": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100.\nThe post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-02T13:17:04+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "bb2bba43f909",
+    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
+    "published": "2026-12-02T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "560b6ad52ba1",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "summary_original": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "thumbnail": "",
+    "published": "2026-12-02T13:01:50+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "b382732c910e",
+    "title": "Motional goes driverless in Las Vegas",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "summary_original": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "thumbnail": "",
+    "published": "2026-12-02T13:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "1fae24a86467",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "summary_original": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "thumbnail": "",
+    "published": "2026-12-02T13:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "295a52f478f5",
+    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+    "summary_original": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerab...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
+    "published": "2026-12-02T12:59:04+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "20b5024701da",
+    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+    "summary_original": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU.\nThe article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
+    "published": "2026-12-02T12:43:38+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "2f9c47ee5d57",
+    "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+    "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+    "summary_original": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations.\nThe article Anthropic alerted the FBI over a Claude user&#039;s bomb joke, bringing South Korean police and a tactical unit to hi...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat.png",
+    "published": "2026-12-02T12:42:42+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "db682fa5a93b",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "summary_original": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-02T11:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "26298168607d",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "summary_original": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Niall-Firth.png",
+    "published": "2026-12-02T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "e11a97b2448c",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "summary_original": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-02T09:30:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "247d3279e83c",
+    "title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
+    "url": "https://gigazine.net/news/20261202-switchbot-hub4/",
+    "summary_original": "家電ごとにそれぞれ分かれているリモコンを1つにまとめることができるスマートリモコン「SwitchBot ハブ」シリーズに、スマートスピーカーがなくても単体でAI音声操作が可能な「SwitchBot ハブ4」が2026年12月20日(日)から加わります。新しいハブで生活がどのように変化することになるのか、実際に音声操作を試してみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-02T09:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c21bcd2b4d49",
+    "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+    "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+    "summary_original": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027.\nThe post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-02T08:38:21+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "e50fc56ffb37",
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "summary_original": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-02T07:27:57-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "896df37b7ed7",
+    "title": "Will Congress hunt Jensen Huang for sport?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "summary_original": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-02T07:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "723457add080",
+    "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+    "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+    "summary_original": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits.\nThe post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-02T06:54:35+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "a9ce47e4af7f",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "summary_original": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "thumbnail": "",
+    "published": "2026-12-02T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "acebe2062714",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "summary_original": "New algorithm is wildly impractical. Here's why it matters anyway.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+    "published": "2026-12-01T19:17:08+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "d938a9563059",
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "summary_original": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-01T17:15:33-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "a9a14baf8353",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "summary_original": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "thumbnail": "",
+    "published": "2026-12-01T16:30:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "dbc3a09183ff",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-01T15:50:26+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "3a73377aa4a3",
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "summary_original": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
+    "published": "2026-12-01T15:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "3b564a1fc6b6",
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/woman-walking-with-bacteria-attacking-her_thumb.jpg?w=840",
+    "published": "2026-12-01T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  }
+]
