@@ -1,0 +1,362 @@
+[
+  {
+    "id": "6bfeb5cdf6eb",
+    "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+    "url": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+    "summary_original": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-06T09:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "1ded832bf18f",
+    "title": "その人の「歩き方」から肝臓や睡眠などの健康状態に関する手がかりが得られる可能性",
+    "url": "https://gigazine.net/news/20261206-walk-reveal-liver-sleep-health/",
+    "summary_original": "たくさん歩くことは健康にいい影響を与えることが知られていますが、同時に体の状態が「歩き方」に現れることも知られています。新たな研究では、その人の歩き方を分析することで肝臓や睡眠などの健康状態に関する手がかりが得られる可能性が示されました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-06T08:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c285d4f968da",
+    "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+    "summary_original": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+    "thumbnail": "",
+    "published": "2026-12-06T07:42:25+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "6c0c6c07f927",
+    "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+    "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+    "summary_original": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-06T05:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "049f36a6a7f8",
+    "title": "リモートワークは出生率を向上させるのか？",
+    "url": "https://gigazine.net/news/20261205-remote-work-birth-rates-careers/",
+    "summary_original": "リモートワークになると毎日の通勤から解放され、仕事の合間に家事をしたり子育てしやすい地域に引っ越したりしやすくなるため、「リモートワークは出生率向上に役立つ」と考える人もいます。テキサス大学オースティン校の経済学者が、リモートワークが本当に出生率を向上させるのかどうかを調査しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-05T22:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "00333832e983",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary_original": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "thumbnail": "",
+    "published": "2026-12-05T20:22:40+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "a14fb67adfe5",
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "summary_original": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret.\nThe article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+    "published": "2026-12-05T20:04:56+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "79a3a7a048c1",
+    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+    "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+    "summary_original": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.\nThe article The &quot;Bitter Lesson&quot; lesson now applies to the software that runs AI agents appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
+    "published": "2026-12-05T20:00:14+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "3a1adfac57c7",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "summary_original": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "thumbnail": "",
+    "published": "2026-12-05T18:51:03+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "b8a6631349e9",
+    "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+    "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+    "summary_original": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-05T18:33:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "bb6b2ee2f412",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "summary_original": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-05T17:46:47-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "435db3f7d382",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "summary_original": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "thumbnail": "",
+    "published": "2026-12-05T16:45:11+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "7a20785e0960",
+    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "summary_original": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.\nThe article Chinese AI developers target Google&#039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+    "published": "2026-12-05T16:07:52+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "14584e131f0b",
+    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+    "summary_original": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response.\nThe article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+    "published": "2026-12-05T15:36:48+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "c96713cb80e5",
+    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+    "summary_original": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-05T15:18:20+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "e4bb45878045",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary_original": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-05T14:49:32-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "e02d2fc1c500",
+    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+    "summary_original": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI.\nThe article YouTube cuts &quot;fully AI&quot; songs from music subscription payouts and adds voice-mimicry detection for artists appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png",
+    "published": "2026-12-05T14:01:59+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "344eb401412d",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "summary_original": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-05T10:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "870ba9272c2f",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary_original": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "thumbnail": "",
+    "published": "2026-12-05T09:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "f93080aacca5",
+    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+    "summary_original": "ローソンはロボットを使用して調理したラーメンを販売する。",
+    "thumbnail": "",
+    "published": "2026-12-05T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "5e879b998881",
+    "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+    "summary_original": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+    "thumbnail": "",
+    "published": "2026-12-05T07:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "6fe36d491058",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary_original": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "thumbnail": "",
+    "published": "2026-12-05T01:29:08+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "17f3daa48d3c",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary_original": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "thumbnail": "",
+    "published": "2026-12-05T00:14:47+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "bae9bff50c7c",
+    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "summary_original": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-04T16:37:31+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "b71f14340ab8",
+    "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+    "summary_original": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+    "thumbnail": "",
+    "published": "2026-12-04T16:36:58+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "ef6bf06f9575",
+    "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+    "summary_original": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+    "thumbnail": "",
+    "published": "2026-12-04T16:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "36c9e1ec4903",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary_original": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "thumbnail": "",
+    "published": "2026-12-04T16:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "aab698177d58",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-04T15:30:06+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "1f2266d645ac",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "summary_original": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-04T13:45:03-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "5bd2716a4332",
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+    "published": "2026-12-04T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "aa66d6e2b236",
+    "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+    "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "summary_original": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.\nThe post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-04T10:50:28+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "f4c0202f860a",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "summary_original": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-04T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "bce34ad747c9",
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "summary_original": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-04T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "277f68ff6d6f",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "summary_original": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-04T08:57:34-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "7218451dd3a6",
+    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "summary_original": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-04T08:17:08+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "661c521c0c1d",
+    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+    "summary_original": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.\nThe post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-04T05:28:03+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  }
+]
