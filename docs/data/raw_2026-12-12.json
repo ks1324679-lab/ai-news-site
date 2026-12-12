@@ -1,0 +1,402 @@
+[
+  {
+    "id": "46d2ea637b5c",
+    "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+    "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+    "summary_original": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-12T18:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "10bc01b2399f",
+    "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+    "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+    "summary_original": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画を交えてチェックしてみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-12T17:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c28a0aee39eb",
+    "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+    "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+    "summary_original": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-12T16:15:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c17664855858",
+    "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+    "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+    "summary_original": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自のブラウザエンジン「Gecko」の導入を阻むAppleの条件について説明しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-12T15:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "770a7a66927e",
+    "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+    "url": "https://gigazine.net/news/20261212-tsuzuri/",
+    "summary_original": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存文章の解析まで実際に使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-12T12:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "36ff40e58c3f",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "summary_original": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+    "thumbnail": "",
+    "published": "2026-12-12T09:26:31+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "f9b796283753",
+    "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+    "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+    "summary_original": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.\nThe post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-12T00:56:45+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "d319b8d2970b",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "summary_original": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "thumbnail": "",
+    "published": "2026-12-12T00:11:21+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "71c0b60542aa",
+    "title": "VMware now requires “entitlement-verified logins” to access support articles",
+    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+    "summary_original": "This will boost \"platform security,\" Broadcom tells Ars.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
+    "published": "2026-12-11T21:21:37+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "57545ea791bb",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "summary_original": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "thumbnail": "",
+    "published": "2026-12-11T20:57:05+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "f3b804656737",
+    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+    "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "summary_original": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall.\nThe article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+    "published": "2026-12-11T20:45:53+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "f5c54ee56f5d",
+    "title": "Midjourney is back with a major V9 update to its AI image generator",
+    "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+    "summary_original": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside V9.\nThe article Midjourney is back with a major V9 update to its AI image generator appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+    "published": "2026-12-11T19:43:33+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "545bcac55ec9",
+    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "summary_original": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself.\nThe article Nearly every scenario in Anthropic&#039;s new paper ends in an AI explosion by 2029 appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+    "published": "2026-12-11T19:28:21+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "7da6593bc878",
+    "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+    "summary_original": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+    "thumbnail": "",
+    "published": "2026-12-11T19:05:53+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "041adb55434a",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "summary_original": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "thumbnail": "",
+    "published": "2026-12-11T19:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "6337ac70378b",
+    "title": "Why dim software factories are the way forward",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "summary_original": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+    "published": "2026-12-11T18:23:07+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "b95cf340273c",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "summary_original": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-11T18:13:05-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "c1cb18cd4ea2",
+    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+    "summary_original": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+    "thumbnail": "",
+    "published": "2026-12-11T18:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "b2337c9dd09c",
+    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+    "summary_original": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself.\nThe article Alibaba&#039;s Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+    "published": "2026-12-11T17:47:29+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "8575962908ac",
+    "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+    "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+    "summary_original": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals.\nThe article OpenAI&#039;s first usage figures show that a tiny slice of heavy users is driving AI&#039;s real resource load appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+    "published": "2026-12-11T16:19:10+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "741d6d55d773",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "summary_original": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "thumbnail": "",
+    "published": "2026-12-11T16:10:27+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "aa77599443c7",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "summary_original": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "thumbnail": "",
+    "published": "2026-12-11T16:05:06+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "ef1511722bc8",
+    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-11T16:00:03+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "76b44e502752",
+    "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+    "summary_original": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
+    "thumbnail": "",
+    "published": "2026-12-11T16:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "83c744f8439f",
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "summary_original": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "thumbnail": "",
+    "published": "2026-12-11T15:59:27+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "cb6f5cba8658",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "summary_original": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-11T14:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "2f6290b25363",
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;",
+    "thumbnail": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
+    "published": "2026-12-11T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "df5fc9f755c9",
+    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+    "summary_original": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.\nThe post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-11T12:02:45+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "71126cebbb05",
+    "title": "The minimalist phones are starting to figure it out",
+    "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "summary_original": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-11T10:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "6dd94389106e",
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+    "summary_original": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
+    "published": "2026-12-11T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "752b5aac0e8b",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "summary_original": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-11T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "ae04f9e46c6c",
+    "title": "Meta’s Muse Charm is a little too cute",
+    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "summary_original": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-11T08:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "cfc3a6296d87",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "summary_original": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-11T08:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "b2d19677b025",
+    "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+    "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+    "summary_original": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.\nThe post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-11T03:32:19+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "0dc765870755",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "summary_original": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "thumbnail": "",
+    "published": "2026-12-11T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "2e7622819152",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-11T00:00:00+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "831fea8e766d",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-11T00:00:00+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "d1c99a2cf4ff",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "summary_original": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+    "published": "2026-12-10T21:02:53+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "6def0ecf6916",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-10T19:15:09+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "4bfc3b68f38f",
+    "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+    "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+    "summary_original": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.\nThe post AI Writes the Code. Who&#8217;s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-10T15:32:23+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  }
+]
