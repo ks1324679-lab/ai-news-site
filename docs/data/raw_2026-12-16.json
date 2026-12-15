@@ -1,0 +1,402 @@
+[
+  {
+    "id": "676dc864a819",
+    "title": "数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」",
+    "url": "https://gigazine.net/news/20261215-sand/",
+    "summary_original": "ブラウザ上で3Dグラフィックスを描画するWebGL2を使い、端末に応じて既定で最大40万粒の砂をリアルタイムに計算して質感や音の違いまで再現できるウェブアプリが「Sand」です。さらに画面を傾けるとサラサラと滑り落ち、指やマウスでなぞると溝ができるほどリアルに動くとのことなので、実際に使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-15T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "5c7d4ab7abce",
+    "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
+    "url": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
+    "summary_original": "中国・上海に本拠を置く大手半導体メーカー・中芯国際集成電路製造有限公司(SMIC)の共同創業者・謝志峰(Xie Zhifeng)氏が、騰訊科技(テンセントテクノロジーズ)の対談番組「翎听 theSignal」に登場し、SMICの企業としての歩みや半導体産業の現状などについて語りました。謝氏によると、SMICの最盛期には台湾・TSMCとの技術格差は1年ほどに詰まっていたそうですが、そこから差がつきTSMCに5～6年は後れを取っているそうです。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-15T22:30:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "6002c32cd8ff",
+    "title": "Armから削除要請を受けた個人サイトがコミュニティによる大きな反応のおかげで存続決定",
+    "url": "https://gigazine.net/news/20261215-arm-architecture-website/",
+    "summary_original": "ArmのCPU命令セットに関する技術情報をまとめた個人サイト「Jon's Arm Instruction Set Architecture Reference」がArmからの要請を受けて閉鎖される予定でしたが、コミュニティからの大きな反響を受け、Armからサイトの運営を継続する許可を得たことが2026年12月14日に明らかになりました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-15T22:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "da24f099f9dd",
+    "title": "「GitHub Sponsors」にはまだバグがありオープンソース開発者に未払いの寄付金がある",
+    "url": "https://gigazine.net/news/20261215-github-sponsors/",
+    "summary_original": "オープンソースソフトウェアの開発者を金銭的に支援できるGitHubの寄付機能「GitHub Sponsors」でバグが発生し、寄付金が全額手数料として徴収されていたことが2026年12月に判明しました。GitHubはすぐにこのバグを修正しましたが、別のバグが1年以上放置されており5553オーストラリアドル(約58万円)が未払いになっているとGitHubユーザーが報告しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-15T20:45:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "38474f4422ea",
+    "title": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
+    "url": "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/",
+    "summary_original": "近年は健康に気をつかってお酒ではなくノンアルコール飲料を選ぶ人が増えています。しかし「ノンアルコール飲料はどうしても味に違和感がある」と感じている人もいるはず。ベルギーの研究チームは、AIを用いてノンアルコール飲料で「本物のお酒らしい味わい」を再現しようと試みています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-15T19:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "1bd06f666c1f",
+    "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+    "summary_original": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。",
+    "thumbnail": "",
+    "published": "2026-12-15T17:04:30+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "8eebf4b10ce5",
+    "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+    "summary_original": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+    "thumbnail": "",
+    "published": "2026-12-15T17:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "0020340667db",
+    "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+    "summary_original": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。",
+    "thumbnail": "",
+    "published": "2026-12-15T14:02:52+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "63522c0620a1",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "summary_original": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "thumbnail": "",
+    "published": "2026-12-15T14:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "b3d002d2f96c",
+    "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+    "summary_original": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+    "thumbnail": "",
+    "published": "2026-12-15T13:43:58+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "ef14e9ef5971",
+    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+    "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+    "summary_original": "Claude Enterprise customers can now let an automatic router choose which model handles each chat.\nThe article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
+    "published": "2026-12-15T13:13:57+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "fb02ff7a79d9",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
+    "published": "2026-12-15T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "a884dbf6caac",
+    "title": "蓄積された2D図面をAIで3Dモデル化",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+    "summary_original": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。",
+    "thumbnail": "",
+    "published": "2026-12-15T13:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "999a324f9d3c",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "summary_original": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "thumbnail": "",
+    "published": "2026-12-15T12:41:58+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "946e5fbb51d2",
+    "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+    "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+    "summary_original": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.\nThe post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-15T12:30:29+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "ae1f1a8773e1",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "summary_original": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+    "thumbnail": "",
+    "published": "2026-12-15T12:24:20+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "ac0ad8f44fb5",
+    "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+    "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+    "summary_original": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android.\nThe article Claude&#039;s new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+    "published": "2026-12-15T12:11:59+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "3ef745d4673d",
+    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+    "summary_original": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.\nThe article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png",
+    "published": "2026-12-15T12:10:55+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "f8285d078e11",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "summary_original": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "thumbnail": "",
+    "published": "2026-12-15T12:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "714548ea8d34",
+    "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+    "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+    "summary_original": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots.\nThe article Thick factory manuals were always out of date, so now AI just wa...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ai_training_at_factory-scaled.jpg",
+    "published": "2026-12-15T11:55:06+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "9bb67b566ab6",
+    "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+    "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+    "summary_original": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity.\nThe article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/perplexity.png",
+    "published": "2026-12-15T11:45:18+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "0dc5e581af6a",
+    "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+    "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+    "summary_original": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-15T11:01:02+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "3a2d72ea4c34",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "summary_original": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-15T08:24:23+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "8d9ed7ba184d",
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "summary_original": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-15T07:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "4b8dbf88f487",
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "summary_original": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-15T06:30:59-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "59b3a083abc8",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "summary_original": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "thumbnail": "",
+    "published": "2026-12-15T06:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "64baf9e8b6ca",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "summary_original": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "thumbnail": "",
+    "published": "2026-12-15T00:46:47+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "85178ba60e39",
+    "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+    "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+    "summary_original": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.\nThe post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-15T00:10:03+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "ca8574c144c4",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-14T21:49:44+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "c104ce355660",
+    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "summary_original": "The NemesIIS fallout is still very much in play.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
+    "published": "2026-12-14T21:38:06+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "384a148c8c34",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "summary_original": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "thumbnail": "",
+    "published": "2026-12-14T20:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "4b5203c14ce9",
+    "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+    "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+    "summary_original": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.\nThe post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-14T18:23:33+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "462d659d4dc2",
+    "title": "We might be easier to clone than we think",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "summary_original": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-14T18:07:49+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "7f95edc1fb2b",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "summary_original": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "thumbnail": "",
+    "published": "2026-12-14T18:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "6ed95464f460",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "summary_original": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "thumbnail": "",
+    "published": "2026-12-14T18:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "4bd5e1425426",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "summary_original": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-14T14:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "e133ed5ff50b",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "summary_original": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-14T13:32:19-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "efd824ae6af7",
+    "title": "Apple is delaying Siri Recap and Live Rewind",
+    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "summary_original": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-14T13:16:12-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "38762b89525d",
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/Modular-System_Full.jpg?w=840",
+    "published": "2026-12-14T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "920a014b607f",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "summary_original": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "thumbnail": "",
+    "published": "2026-12-14T12:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  }
+]
