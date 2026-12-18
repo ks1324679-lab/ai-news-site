@@ -1,0 +1,402 @@
+[
+  {
+    "id": "f38c7b652d20",
+    "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
+    "url": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
+    "summary_original": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-19T08:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "629a3e684294",
+    "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "summary_original": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+    "thumbnail": "",
+    "published": "2026-12-19T07:33:36+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "d39c4f230f89",
+    "title": "2027年冬開始の新作アニメ一覧",
+    "url": "https://gigazine.net/news/20261219-anime-2027winter/",
+    "summary_original": "放送・配信中のアニメが終わり、入れ替わりに新たな作品が始まる時期がやってきました。2026年秋(2026年12月～2027年2月ごろ)に始まるアニメの数は記事作成時点集計で82本。近年の傾向に違わず多めです。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-19T06:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "f66a0a1a227e",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "summary_original": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "thumbnail": "",
+    "published": "2026-12-18T23:43:27+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "161a713e3f88",
+    "title": "Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1",
+    "url": "https://gigazine.net/news/20261218-firenook/",
+    "summary_original": "Googleのアプリ開発基盤Firebaseのローカル開発に使われる公式のFirebase Local Emulator Suiteは、Firestoreなど主要なエミュレーターがJava環境に依存しており、開発者からは高スペックPCでもメモリ不足によるデータ消失や管理画面の古さが課題に挙げられていました。こうした不満を解消するためにプログラミング言語のRustで構築された代替ツールが「Firenook」です。既存のSDKやポートを変えずに利用でき、公式ベンチマークで書き込み速度約40倍・メモリ使用量約10分の1を記録したほか、Hacker NewsではFirebase共同創業者からも称賛を受けています。Java不要で動く同ツールを実際に使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-18T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "5304104e9049",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "summary_original": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+    "published": "2026-12-18T22:55:08+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "d4585979f444",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "summary_original": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "thumbnail": "",
+    "published": "2026-12-18T22:19:44+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "fe4c094ac9aa",
+    "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+    "url": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
+    "summary_original": "スマートフォンやゲーム機、PCパーツといった電子機器の受託生産を行っている、「Foxconn」のブランド名で知られる台湾の企業グループ・鴻海科技集団が、2000万台湾ドル(約9740万円)以上に相当するNVIDIA製半導体が子会社の工場から消えた事件を受ける形で、当該子会社の従業員全員を解雇したことがわかりました。消えた半導体は少なくとも10人の従業員が香港や中国に向けて売却していたとみられています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-18T22:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "e41186f501d5",
+    "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
+    "url": "https://gigazine.net/news/20261218-just-the-links/",
+    "summary_original": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-18T21:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "0e0621b8ee3c",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "summary_original": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "thumbnail": "",
+    "published": "2026-12-18T20:48:26+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "a5967d851d85",
+    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+    "summary_original": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance.\nThe article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
+    "published": "2026-12-18T19:14:55+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "986d1a264e0a",
+    "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+    "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+    "summary_original": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.\nThe article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+    "published": "2026-12-18T18:34:29+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "5ab4ef7b6b1f",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "summary_original": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-18T18:04:08-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "1d9862f1ac6c",
+    "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+    "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+    "summary_original": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too.\nThe article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+    "published": "2026-12-18T17:43:37+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "a7c752d18f14",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "summary_original": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-18T17:37:33-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "11a428557bbc",
+    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "summary_original": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+    "published": "2026-12-18T17:23:52+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "da87987c69c3",
+    "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+    "summary_original": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。",
+    "thumbnail": "",
+    "published": "2026-12-18T16:33:20+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "036af853acab",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "summary_original": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "thumbnail": "",
+    "published": "2026-12-18T16:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "63ec4c6bc63e",
+    "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+    "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+    "summary_original": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence.\nThe article UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+    "published": "2026-12-18T15:10:36+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "9e9fcab5df8b",
+    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+    "summary_original": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.\nThe post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-18T14:43:28+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "9067fe12209d",
+    "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+    "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+    "summary_original": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting.\nThe article Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
+    "published": "2026-12-18T13:22:46+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "746b6662d6b8",
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
+    "published": "2026-12-18T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "6f95552a98e5",
+    "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+    "summary_original": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
+    "thumbnail": "",
+    "published": "2026-12-18T12:45:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "63d35aac2d33",
+    "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+    "summary_original": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
+    "thumbnail": "",
+    "published": "2026-12-18T12:32:46+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "b7ddf7d1df76",
+    "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+    "summary_original": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。",
+    "thumbnail": "",
+    "published": "2026-12-18T12:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "e1d56f3fa2b6",
+    "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+    "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+    "summary_original": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.\nThe post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-18T11:58:44+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "eb26097c6113",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary_original": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "thumbnail": "",
+    "published": "2026-12-18T11:30:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "b30a1dcf6f44",
+    "title": "Why people aren’t always on board with longevity research",
+    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "summary_original": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-18T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "e6e7798541f4",
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "summary_original": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-18T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "19c85195825b",
+    "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+    "summary_original": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.\nThe post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-18T08:24:50+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "a76f35cf4431",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "summary_original": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-18T08:00:03-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "f001ab0ca8b9",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary_original": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "thumbnail": "",
+    "published": "2026-12-18T08:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "e451cf926491",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "summary_original": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "thumbnail": "",
+    "published": "2026-12-18T08:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "ebca92d3eca8",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-18T05:00:13+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "7c2d97dd444e",
+    "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+    "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+    "summary_original": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.\nThe post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost.",
+    "thumbnail": "https://www.marktechpost.com/dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/czlas193rl2qv940hnip.png",
+    "published": "2026-12-18T02:26:21+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "aa114080021a",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary_original": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "thumbnail": "",
+    "published": "2026-12-18T01:32:25+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "a196383d758c",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "summary_original": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "thumbnail": "",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "ec98f1bb126a",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "summary_original": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "thumbnail": "",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "bd02d047a250",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "9a38f7538f22",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "summary_original": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T21:01:55-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  }
+]
