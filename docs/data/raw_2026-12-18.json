@@ -1,0 +1,402 @@
+[
+  {
+    "id": "bd5c8416566c",
+    "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+    "summary_original": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
+    "thumbnail": "",
+    "published": "2026-12-18T08:30:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "7f2a1025a00a",
+    "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+    "summary_original": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
+    "thumbnail": "",
+    "published": "2026-12-18T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "eefc1d750cf0",
+    "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+    "summary_original": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
+    "thumbnail": "",
+    "published": "2026-12-18T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "5eb3b19baedd",
+    "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+    "url": "https://gigazine.net/news/20261218-ai-miserable/",
+    "summary_original": "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-18T08:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "64533e2e3351",
+    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+    "summary_original": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
+    "thumbnail": "",
+    "published": "2026-12-18T07:10:50+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "6e03dc271aba",
+    "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+    "summary_original": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+    "thumbnail": "",
+    "published": "2026-12-18T07:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "716e03a2fbb1",
+    "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+    "url": "https://gigazine.net/news/20261218-opensky/",
+    "summary_original": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-18T07:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "6689a03378d9",
+    "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+    "url": "https://gigazine.net/news/20261217-orca/",
+    "summary_original": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit worktreeを使って並列実行・連携させ、PC・リモートサーバー・スマートフォンから開発を続けられます。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-17T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "757955c213b1",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-17T22:51:03+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "0ce5ba104633",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "summary_original": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "thumbnail": "",
+    "published": "2026-12-17T22:16:36+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "e0661c3be2db",
+    "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+    "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
+    "summary_original": "iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニアのordinal0さんが報告しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-17T21:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "ea513bf8890b",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "summary_original": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "thumbnail": "",
+    "published": "2026-12-17T20:58:38+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "f06ee808a040",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "summary_original": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "thumbnail": "",
+    "published": "2026-12-17T20:52:29+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "bd3050b0bee2",
+    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+    "summary_original": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking.\nThe article Claude&#039;s new Quick Write feature lets you dictate into almost any desktop app appeared first on The Dec...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+    "published": "2026-12-17T20:02:05+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "18966823ae06",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "summary_original": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "thumbnail": "",
+    "published": "2026-12-17T19:55:41+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "292e3077781c",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "summary_original": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+    "thumbnail": "",
+    "published": "2026-12-17T19:30:32+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "82a3937068c1",
+    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+    "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+    "summary_original": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending.\nThe article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared fi...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/cybersecurity_kraken-1.png",
+    "published": "2026-12-17T19:25:53+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "ee648e07b25f",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-17T19:24:18+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "354b00d4fa15",
+    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "summary_original": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research?\nThe article Anthropic publishes hund...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents.png",
+    "published": "2026-12-17T18:39:41+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "661040b54909",
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "summary_original": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-17T18:30:17+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "5482f6c50272",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-17T17:52:43+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "7d96c161c899",
+    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "summary_original": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027.\nThe article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
+    "published": "2026-12-17T17:41:20+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "2fc3357eff82",
+    "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+    "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+    "summary_original": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app.\nThe article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/06/google_logo_wall-2.png",
+    "published": "2026-12-17T17:00:48+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "74d9d3042ad3",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "summary_original": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "thumbnail": "",
+    "published": "2026-12-17T17:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "771c21f49109",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "summary_original": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T16:56:23-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "fb71108c4ac5",
+    "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+    "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+    "summary_original": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. [&#8230;]\nThe post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-17T14:14:33+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "8876cc607310",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "summary_original": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T13:53:08-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "c0926e8e0083",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "summary_original": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T13:12:25-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "97218ef6a88b",
+    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
+    "published": "2026-12-17T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "f1164db38a17",
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "summary_original": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-17T11:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "82d1316514c2",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "summary_original": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T10:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "f72073fbb012",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "summary_original": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-17T09:40:09+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "b7eb7959dca1",
+    "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+    "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+    "summary_original": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.\nThe post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-17T09:25:17+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "b51f8c8914f6",
+    "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+    "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+    "summary_original": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Matting」、動画のダウンロードや編集ができる「VideoProc Converter AI」などのAIツールを最大77％オフで購入できるほか、買い切りソフトを購入すると別ソフトの年間無料ライセンスが付いてくるなど、お得感満点の見逃せないキャンペーンとなっています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-17T09:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "ccd0b6d1a3fc",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "summary_original": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-17T08:30:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "6b9d882a63f8",
+    "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+    "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+    "summary_original": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.\nThe post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-17T05:25:14+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "4423eaba0dcc",
+    "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+    "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+    "summary_original": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.\nThe post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost.",
+    "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works.png",
+    "published": "2026-12-17T02:26:09+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "62c66f00bb66",
+    "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+    "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+    "summary_original": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.\nThe post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-17T01:08:19+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "2e94190f1c15",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "summary_original": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "thumbnail": "",
+    "published": "2026-12-17T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "02f8206eb573",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-17T00:00:00+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  }
+]
