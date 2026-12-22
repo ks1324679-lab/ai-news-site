@@ -1,0 +1,382 @@
+[
+  {
+    "id": "6a72899570fc",
+    "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+    "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+    "summary_original": "OpenAIが、企業や研究機関をAIの最前線へとつなぐ新しいプログラム「OpenAI Voyager」を発表しました。このプログラムを通じて最初に提供されるモデル「GPT-Ada」も公開されています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T11:14:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "7df826debd0c",
+    "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
+    "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+    "summary_original": "Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026年12月21日に発表しました。コーディングや分析、デザインなどの能力が向上したほか、自然言語による指示で3Dモデルを設計できる新機能「Claude 3D Builds」もベータ版として公開されています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T10:56:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "e4dcaf4622f2",
+    "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+    "summary_original": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。",
+    "thumbnail": "",
+    "published": "2026-12-22T10:38:41+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "baaa73894663",
+    "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能",
+    "url": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+    "summary_original": "OpenAIがサイバー攻撃対策に特化したAIモデル「GPT-6.2 Cyber」を現地時間の2026年12月21日に発表しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T10:37:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "cd99d616a7ec",
+    "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+    "summary_original": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+    "thumbnail": "",
+    "published": "2026-12-22T10:31:26+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "b8c2898478c7",
+    "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+    "summary_original": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+    "thumbnail": "",
+    "published": "2026-12-22T09:30:17+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "5eeeafbf9c99",
+    "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+    "summary_original": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。",
+    "thumbnail": "",
+    "published": "2026-12-22T09:05:35+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "43143493d95b",
+    "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
+    "url": "https://gigazine.net/news/20261222-styledocx/",
+    "summary_original": "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です。117種類のデザインパーツと168通りのテーマを備えているとのことなので、実際に複数の生成AIを使って営業活動報告書やシステムの基本設計書を作成し、StyleDocxの使い勝手を確かめてみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T09:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "32e40c307814",
+    "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+    "summary_original": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの活用事例も紹介した。",
+    "thumbnail": "",
+    "published": "2026-12-22T08:50:14+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "d82fdc047892",
+    "title": "みんなはどんな保険に加入しているのか？株・証券・仮想通貨への関心はあるのか？GIGAZINE読者に聞いてみた",
+    "url": "https://gigazine.net/news/20261222-gigazine-user-insurance/",
+    "summary_original": "医療保険や自動車保険、火災保険といった昔からある身近なものからペット保険やゴルファー保険などの比較的新しくマイナーな保険まで、一口に保険といっても種類はさまざまです。GIGAZINE読者がどのような保険に加入しているのか、2026年夏に実施したプレゼントアンケートの回答をもとに年代ごとの違いもあわせて調べてみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T08:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "5224544e093a",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "summary_original": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "thumbnail": "",
+    "published": "2026-12-21T21:55:48+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "f6c8b31ce80c",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary_original": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "thumbnail": "",
+    "published": "2026-12-21T21:35:40+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "5b4493926cad",
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "summary_original": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down.\nThe article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+    "published": "2026-12-21T21:06:47+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "fcf6941f73a8",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "summary_original": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "thumbnail": "",
+    "published": "2026-12-21T20:14:47+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "6de10fd07aa2",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "summary_original": "Pricing will remain the same for both models.",
+    "thumbnail": "",
+    "published": "2026-12-21T19:30:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "4d10f326c27e",
+    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+    "summary_original": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.\nThe article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+    "published": "2026-12-21T19:28:37+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "7b0d00980a43",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary_original": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-21T19:26:41+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "e3415685a9d6",
+    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "summary_original": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research.\nThe article OpenAI&#039;s GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
+    "published": "2026-12-21T18:55:59+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "6f44616415be",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "summary_original": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "thumbnail": "",
+    "published": "2026-12-21T18:13:37+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "7d88de92a2df",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-21T18:12:39+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "8f912b41de91",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "summary_original": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T18:05:26-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "674ef9f14ac0",
+    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "summary_original": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as more children and other vulnerable people turn to chatbots.\nThe article AI chatbot companies are blocking independent tests for mental health risks, study finds appeared first on Th...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
+    "published": "2026-12-21T17:47:33+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "4c3bd811712d",
+    "title": "New York requires AI developers to disclose what data they train their models on",
+    "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+    "summary_original": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works.\nThe article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+    "published": "2026-12-21T17:44:41+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "0c400399be14",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-21T17:08:49+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "a20eee0a5843",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "summary_original": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T14:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "6ec55bfb4cfd",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "summary_original": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "thumbnail": "",
+    "published": "2026-12-21T14:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "9fc08736326d",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+    "published": "2026-12-21T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "c6eb2fab1df4",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "summary_original": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T10:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "3077fc109754",
+    "title": "The six worst technologies of 2026",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "summary_original": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+    "published": "2026-12-21T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "95d293485361",
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "summary_original": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T09:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "2e8535dcb946",
+    "title": "When we look at AI all we see is ourselves",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "summary_original": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T07:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "da1f23461aa4",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "summary_original": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "thumbnail": "",
+    "published": "2026-12-21T06:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "0b22b90d4ddf",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "summary_original": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "thumbnail": "",
+    "published": "2026-12-21T05:44:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "e7afd40c788f",
+    "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+    "summary_original": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.\nThe post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-21T04:24:45+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "95749477a11e",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary_original": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "thumbnail": "",
+    "published": "2026-12-21T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "868e80f65a3f",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary_original": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "thumbnail": "",
+    "published": "2026-12-21T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "ce635343279f",
+    "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+    "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+    "summary_original": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the [&#8230;]\nThe post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTech...",
+    "thumbnail": "",
+    "published": "2026-12-20T15:20:41+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "8180cadb413d",
+    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "summary_original": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.\nThe post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-20T06:17:58+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  }
+]
