@@ -1,0 +1,382 @@
+[
+  {
+    "id": "c29ed86dc075",
+    "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+    "summary_original": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+    "thumbnail": "",
+    "published": "2026-12-23T09:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "d51bf784d14b",
+    "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+    "summary_original": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+    "thumbnail": "",
+    "published": "2026-12-23T09:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "f3a049115cf0",
+    "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+    "summary_original": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+    "thumbnail": "",
+    "published": "2026-12-23T08:39:45+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "82311150dc6d",
+    "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+    "summary_original": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。",
+    "thumbnail": "",
+    "published": "2026-12-23T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "834187f531aa",
+    "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+    "summary_original": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。",
+    "thumbnail": "",
+    "published": "2026-12-23T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "f1607bb6b168",
+    "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
+    "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+    "summary_original": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-23T07:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "8f8d950add74",
+    "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+    "url": "https://gigazine.net/news/20261223-pi-roam/",
+    "summary_original": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-23T06:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "9a747ab6df6f",
+    "title": "実写映画版「ゼルダの伝説」の最初のトレーラーがついに公開、新キャストも続々発表＆公開日は2027年4月29日に決定",
+    "url": "https://gigazine.net/news/20261222-zelda-movie-direct/",
+    "summary_original": "任天堂は2023年11月に実写映画版「ゼルダの伝説」の企画開発開始を発表し、2025年3月に公開日を発表し、2026年5月には公開日を前倒しすることを発表しました。そんな実写映画版「ゼルダの伝説」の最初のトレーラーが「映画『ゼルダの伝説』Direct 2026.12.22」で放送されました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T22:50:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "9aa922926af1",
+    "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+    "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+    "summary_original": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T22:30:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "90269e0685e3",
+    "title": "砂糖＋強炭酸で後味まで爽やかな「三ツ矢冬の贅沢スイート」試飲レビュー",
+    "url": "https://gigazine.net/news/20261222-mitsuya-winter-sweet/",
+    "summary_original": "「三ツ矢サイダー」の冬の新商品として、果糖ブドウ糖液糖を使用せず砂糖だけで甘さを設計した「全糖処方」の強炭酸飲料『三ツ矢冬の贅沢スイート』が2026年12月22日(火)から登場したので、買ってきて飲んでみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-22T21:33:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "ba944951465e",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "summary_original": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "thumbnail": "",
+    "published": "2026-12-22T21:13:30+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "a733e5159daa",
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "summary_original": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "thumbnail": "",
+    "published": "2026-12-22T20:43:51+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "2e13341f6d46",
+    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+    "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+    "summary_original": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April.\nThe article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+    "published": "2026-12-22T19:33:21+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "aa06018794eb",
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "summary_original": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result.\nThe article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+    "published": "2026-12-22T19:28:55+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "893966c9a0cd",
+    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "summary_original": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program.\nThe article &quot;Vibe hacking&quot; let GPT-6.2 Cyber crack a router&#039;s firmware with almost no human help appeared first on The Decod...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+    "published": "2026-12-22T19:11:10+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "84e64b8c45ed",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary_original": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "thumbnail": "",
+    "published": "2026-12-22T19:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "06f560d75ba3",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "summary_original": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-22T17:54:35-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "bf3bb8cdbbe4",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "summary_original": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "thumbnail": "",
+    "published": "2026-12-22T16:41:50+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "d4c603e744d8",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "summary_original": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "thumbnail": "",
+    "published": "2026-12-22T15:45:15+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "924f50242fb9",
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "summary_original": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "thumbnail": "",
+    "published": "2026-12-22T15:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "c8ec61cfe6d9",
+    "title": "Anthropic filters out select training data that could turn Claude against the company",
+    "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+    "summary_original": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans.\nThe article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+    "published": "2026-12-22T14:47:18+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "5dc85070648b",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "summary_original": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-22T14:43:10-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "b5f8c48c5a82",
+    "title": "Amazon opens its product catalog to AI assistant Instinct",
+    "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+    "summary_original": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out.\nThe article Amazon opens its product catalog to AI assistant Instinct appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
+    "published": "2026-12-22T14:16:48+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "af24c0332846",
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+    "published": "2026-12-22T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "41c378d804a4",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary_original": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "thumbnail": "",
+    "published": "2026-12-22T12:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "bee654405a56",
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "summary_original": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+    "published": "2026-12-22T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "8a6741169450",
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "summary_original": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-22T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "3218bf9a8cc5",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "summary_original": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-22T08:27:18-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "05c0827b66cd",
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "summary_original": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-22T05:41:22-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "b1d8e2fc810a",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "summary_original": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "thumbnail": "",
+    "published": "2026-12-22T00:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "7b0d00980a43",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary_original": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-21T19:26:41+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "7d88de92a2df",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-21T18:12:39+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "8f912b41de91",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "summary_original": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-21T18:05:26-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "0c400399be14",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "summary_original": "",
+    "thumbnail": "",
+    "published": "2026-12-21T17:08:49+00:00",
+    "source": "Hugging Face Blog",
+    "language": "en"
+  },
+  {
+    "id": "6ec55bfb4cfd",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "summary_original": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "thumbnail": "",
+    "published": "2026-12-21T14:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "9fc08736326d",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+    "published": "2026-12-21T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "da1f23461aa4",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "summary_original": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "thumbnail": "",
+    "published": "2026-12-21T06:00:00+00:00",
+    "source": "OpenAI Blog",
+    "language": "en"
+  },
+  {
+    "id": "e7afd40c788f",
+    "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+    "summary_original": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.\nThe post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-21T04:24:45+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  }
+]
