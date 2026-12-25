@@ -1,0 +1,282 @@
+[
+  {
+    "id": "404b9fd5edc2",
+    "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+    "summary_original": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+    "thumbnail": "",
+    "published": "2026-12-25T09:10:01+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "14a3d9e79c69",
+    "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+    "summary_original": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+    "thumbnail": "",
+    "published": "2026-12-25T08:30:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "c819fd07c110",
+    "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+    "summary_original": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+    "thumbnail": "",
+    "published": "2026-12-25T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "5c04ca5a2bb8",
+    "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+    "summary_original": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+    "thumbnail": "",
+    "published": "2026-12-25T07:42:53+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "67a18d478a35",
+    "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+    "summary_original": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+    "thumbnail": "",
+    "published": "2026-12-25T07:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "34843ee2d9b7",
+    "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
+    "url": "https://gigazine.net/news/20261225-svt-av2/",
+    "summary_original": "AOMediaのソフトウェア実装ワーキンググループ(SIWG)はAV2ビデオコーディングフォーマットに対応するオープンソースソフトウェアエンコーダー「SVT-AV2」の開発版を一般公開しました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-25T07:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "df467c8077ab",
+    "title": "「感染するがん」が魚で初めて見つかる、がん細胞そのものが寄生虫のように宿主を替えて増殖",
+    "url": "https://gigazine.net/news/20261225-catfish-transmissible-cancer/",
+    "summary_original": "通常、がんは自分の体の細胞が何らかの原因で異常をきたし、無秩序に増殖することで発生します。ところが、アメリカのバーモント大学などの研究チームが北米の湖で見つけたのは、がん細胞そのものがナマズからナマズへと移って増殖する「感染するがん」でした。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-25T06:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "240f32d16c5a",
+    "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+    "url": "https://gigazine.net/news/20261224-octomind/",
+    "summary_original": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-24T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "f723da147028",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary_original": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "thumbnail": "",
+    "published": "2026-12-24T22:32:42+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "23a8f94c88cf",
+    "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+    "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
+    "summary_original": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-24T22:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "92405b384c61",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary_original": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "thumbnail": "",
+    "published": "2026-12-24T16:01:28+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "92a407871bad",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "summary_original": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "thumbnail": "",
+    "published": "2026-12-24T15:00:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "a34f11df471c",
+    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+    "summary_original": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.\nThe post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-24T13:59:18+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "f5ea195eb5c2",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "summary_original": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-24T13:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "6057a3a8fa49",
+    "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+    "url": "https://gigazine.net/news/20261224-present-winter-2026/",
+    "summary_original": "アンケートに答えるだけ！GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケートには協力してもイイヨ！」という人も回答してもらえるとありがたいです。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-24T12:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "c8385a7f4cc1",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "summary_original": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+    "published": "2026-12-24T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "5249816c3bee",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "summary_original": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-24T08:08:03-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "78acf8878039",
+    "title": "The night sky is not your server farm",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "summary_original": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-24T07:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "c05e0b0514e1",
+    "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+    "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+    "summary_original": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose.\nThe post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-24T06:45:15+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "57ec5fef90ec",
+    "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+    "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+    "summary_original": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.\nThe post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-24T06:13:54+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "6d8551d8350e",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "summary_original": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-24T05:50:37-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "624ad9a827db",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary_original": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "thumbnail": "",
+    "published": "2026-12-23T22:19:38+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "e50e1488e889",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "summary_original": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "thumbnail": "",
+    "published": "2026-12-23T18:51:10+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "9cd15b369f0d",
+    "title": "The problem with crop-based jet fuel",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "summary_original": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-23T17:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "76c7210eec43",
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "summary_original": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-23T17:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "1a35c6209639",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "summary_original": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+    "published": "2026-12-23T17:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "1d44d2bbf8c2",
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+    "published": "2026-12-23T13:10:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "99ae54d610cd",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "summary_original": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-23T11:07:21-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  }
+]
