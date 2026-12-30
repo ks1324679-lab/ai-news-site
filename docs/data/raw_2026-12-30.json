@@ -1,0 +1,352 @@
+[
+  {
+    "id": "9c6e5a26313e",
+    "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+    "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+    "summary_original": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-30T10:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "a43b2658697c",
+    "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "summary_original": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+    "thumbnail": "",
+    "published": "2026-12-30T09:00:20+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "23d238aab9d3",
+    "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
+    "url": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
+    "summary_original": "毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那が選外となり、新たにBABYMONSTERのASA(榎並杏紗)、セクシー女優の瀬戸環奈、XGのJURIA(上田純利亜)が選出されています。そんな「世界で最も美しい顔トップ100」の2026年版の全画像をまとめてみました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-30T09:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "867c77b906d3",
+    "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "summary_original": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+    "thumbnail": "",
+    "published": "2026-12-30T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "3a51ef5a2070",
+    "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+    "summary_original": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+    "thumbnail": "",
+    "published": "2026-12-30T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "4a6cc91560f8",
+    "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "summary_original": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+    "thumbnail": "",
+    "published": "2026-12-30T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "22ef8fa0776f",
+    "title": "結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+    "summary_original": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
+    "thumbnail": "",
+    "published": "2026-12-30T08:00:00+09:00",
+    "source": "ITmedia AI+",
+    "language": "ja"
+  },
+  {
+    "id": "b0dfabd95a83",
+    "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+    "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+    "summary_original": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重症度を評価する手法が考案されました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-30T08:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "323de0858993",
+    "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+    "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
+    "summary_original": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwareによる詳細な調査の結果、使われた形式証明の多くが実世界のセキュリティ保証とはかけ離れた「Verification Facade(証明の対象となるモデルと実際のコードが食い違い「形式検証済み」というラベルだけが先行してしまう状態)」や「Verification Theatre(検証や確認を行っているように見える仕組みがあるにもかかわらず実質的な安全性や正確性の担保になっていない状態)」と呼べる状態であることが明らかになりました。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-30T07:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "1113fa956d80",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "summary_original": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "thumbnail": "",
+    "published": "2026-12-30T00:02:26+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "4e4637d23586",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "summary_original": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "thumbnail": "",
+    "published": "2026-12-29T23:23:56+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "ee31d4327395",
+    "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+    "url": "https://gigazine.net/news/20261229-openbot/",
+    "summary_original": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。続きを読む...",
+    "thumbnail": "",
+    "published": "2026-12-29T23:00:00+09:00",
+    "source": "GIGAZINE",
+    "language": "ja"
+  },
+  {
+    "id": "507585ed465e",
+    "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+    "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+    "summary_original": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.\nThe post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-29T22:26:25+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "cc4d886dbbf7",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "summary_original": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "thumbnail": "",
+    "published": "2026-12-29T20:15:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "74afc8eb544b",
+    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "summary_original": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.\nThe article Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+    "published": "2026-12-29T19:06:07+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "1b859f3aee46",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "summary_original": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-29T17:44:41-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "03132e930991",
+    "title": "Hacker steals code from two of Google's Gemini AI models",
+    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "summary_original": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.\nThe article Hacker steals code from two of Google&#039;s Gemini AI models appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+    "published": "2026-12-29T17:35:23+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "c169023a145a",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "summary_original": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "thumbnail": "",
+    "published": "2026-12-29T16:05:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "763a5727c95f",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "summary_original": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "thumbnail": "",
+    "published": "2026-12-29T15:45:00+00:00",
+    "source": "TechCrunch AI",
+    "language": "en"
+  },
+  {
+    "id": "04d149fae1ce",
+    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "summary_original": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.\nThe article Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it appeared first on The Decoder.",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+    "published": "2026-12-29T14:02:07+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "11c8d3517cc9",
+    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "summary_original": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow.\nThe article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared ...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+    "published": "2026-12-29T11:00:10+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "9e59cecd2407",
+    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "summary_original": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate.\nThe article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared firs...",
+    "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+    "published": "2026-12-29T10:16:13+00:00",
+    "source": "The Decoder",
+    "language": "en"
+  },
+  {
+    "id": "7b3d4ee09d2c",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "summary_original": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+    "published": "2026-12-29T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "a7914a6ef4e9",
+    "title": "Four predictions for cybersecurity in 2027",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "summary_original": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-29T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "353659255172",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "summary_original": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-29T08:57:14-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "c07af37e6d26",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary_original": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-29T08:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "697e847d4b68",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "summary_original": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-29T08:00:00-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "3e7fe3994f51",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "summary_original": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "published": "2026-12-29T06:11:29-05:00",
+    "source": "The Verge AI",
+    "language": "en"
+  },
+  {
+    "id": "4b54eebf689c",
+    "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+    "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+    "summary_original": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.\nThe post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost.",
+    "thumbnail": "",
+    "published": "2026-12-29T03:48:13+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "826dcbe249df",
+    "title": "What Is a Token Factory? How It Works, Costs and Limits",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+    "summary_original": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.\nThe post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost.",
+    "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning.png",
+    "published": "2026-12-28T21:47:17+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "da5b5f73ed9d",
+    "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+    "summary_original": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.\nThe post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.",
+    "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png",
+    "published": "2026-12-28T16:51:35+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  },
+  {
+    "id": "7b4efa7fa5db",
+    "title": "2026 was the year that AI changed security forever",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "summary_original": "The good, the bad, and the hype of AI's role in today's security regimens.",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+    "published": "2026-12-28T13:00:38+00:00",
+    "source": "Ars Technica AI",
+    "language": "en"
+  },
+  {
+    "id": "138f3850dbcf",
+    "title": "This invisible light could make indoor air safer",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "summary_original": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+    "thumbnail": "",
+    "published": "2026-12-28T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "8f1a811440dc",
+    "title": "What’s next in space for 2027",
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "summary_original": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
+    "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+    "published": "2026-12-28T10:00:00+00:00",
+    "source": "MIT Technology Review",
+    "language": "en"
+  },
+  {
+    "id": "98a0d117f5a5",
+    "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+    "summary_original": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.\nThe post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost.",
+    "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning.png",
+    "published": "2026-12-28T09:55:58+00:00",
+    "source": "MarkTechPost",
+    "language": "en"
+  }
+]
