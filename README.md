@@ -142,3 +142,28 @@ schedule:
 | GitHub Pages | 無料 |
 | GitHub Actions | 無料（月2000分まで） |
 | **合計** | **完全無料** |
+
+
+## 安定性とテスト
+
+- 取得日時は時差を考慮して比較し、ページには日本時間の日付を表示します。
+- Geminiの一時エラーや不完全な応答は最大2回再試行します。要約できない記事は「日本語要約未取得（原文）」と表示し、成功件数と原文表示件数をログに記録します。全記事の要約失敗・取得0件の場合は更新を失敗扱いにし、前回の公開版を維持します。
+- 過去7日の日付切替は、最後に選択した日付だけを表示します。選択した過去日付はURLにも反映します。
+
+APIキーや外部ニュース取得不要の回帰テスト:
+
+```bash
+python -m unittest discover -s tests -v
+node --check docs/script.js
+```
+
+実ブラウザでの追加検証（PlaywrightとChromiumが必要）:
+
+```bash
+pip install playwright
+playwright install chromium
+python scripts/generate_site.py
+python tests/browser_stability.py
+```
+
+システムにあるChromiumを使う場合は `CHROMIUM_EXECUTABLE` に実行ファイルを指定します。

@@ -680,3 +680,10 @@ body {
         transform: rotate(360deg);
     }
 }
+/* AI要約が失敗した場合、原文表示であることを明示 */
+.summary-warning {
+    font-size: var(--font-size-sm);
+    color: #92400e;
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+}

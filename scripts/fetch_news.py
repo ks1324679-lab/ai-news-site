@@ -18,6 +18,7 @@ import feedparser
 from dateutil import parser as date_parser
 
 from config import RSS_FEEDS, MAX_ARTICLES_PER_FEED, MAX_TOTAL_ARTICLES, HOURS_LOOKBACK, DATA_DIR
+from news_utils import sort_articles, safe_url
 
 
 def extract_thumbnail(entry) -> str:
@@ -108,18 +109,21 @@ def fetch_feed(feed_info: dict) -> list:
                 summary = summary[:500] + "..."
 
             # サムネイル画像の抽出
-            thumbnail = extract_thumbnail(entry)
+            thumbnail = safe_url(extract_thumbnail(entry))
+            url = safe_url(getattr(entry, "link", ""))
+            if not url or not getattr(entry, "title", ""):
+                continue
 
             # 記事IDの生成（URLベースのハッシュ）
-            article_id = hashlib.md5(entry.link.encode()).hexdigest()[:12]
+            article_id = hashlib.md5(url.encode()).hexdigest()[:12]
 
             articles.append({
                 "id": article_id,
                 "title": entry.title,
-                "url": entry.link,
+                "url": url,
                 "summary_original": summary,
                 "thumbnail": thumbnail,
-                "published": published.isoformat() if published else datetime.now(timezone.utc).isoformat(),
+                "published": published.astimezone(timezone.utc).isoformat() if published else datetime.now(timezone.utc).isoformat(),
                 "source": feed_info["name"],
                 "language": feed_info["language"],
             })
@@ -135,13 +139,15 @@ def fetch_feed(feed_info: dict) -> list:
 def deduplicate_articles(articles: list) -> list:
     """タイトルの類似度で重複記事を排除"""
     seen_titles = set()
+    seen_ids = set()
     unique_articles = []
 
     for article in articles:
         # タイトルを正規化して比較
         normalized = article["title"].lower().strip()
-        if normalized not in seen_titles:
+        if normalized not in seen_titles and article["id"] not in seen_ids:
             seen_titles.add(normalized)
+            seen_ids.add(article["id"])
             unique_articles.append(article)
 
     return unique_articles
@@ -163,7 +169,7 @@ def fetch_all_news() -> list:
     all_articles = deduplicate_articles(all_articles)
 
     # 公開日時でソート（新しい順）
-    all_articles.sort(key=lambda x: x["published"], reverse=True)
+    all_articles = sort_articles(all_articles)
 
     # 最大件数に制限
     all_articles = all_articles[:MAX_TOTAL_ARTICLES]

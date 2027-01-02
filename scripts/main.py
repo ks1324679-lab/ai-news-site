@@ -29,8 +29,7 @@ def main():
     # Step 1: ニュース取得
     articles = fetch_all_news()
     if not articles:
-        print("\n⚠ 取得できた記事がありません。処理を終了します。")
-        return
+        raise RuntimeError("取得できた記事がありません。既存の公開版を維持します。")
 
     save_raw_articles(articles, today)
 
